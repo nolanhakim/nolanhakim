@@ -6,9 +6,7 @@ A passionate UI/UX designer and frontend developer who enjoys building intuitive
 
 ## 🔭 About Me
 
-
-Lately, I’ve been focused on:
-
+Lately, I've been focused on:
 - Designing responsive, accessible UI
 - Prototyping user journeys and wireframes
 - Collaborating with dev teams using Figma & design systems
@@ -52,15 +50,18 @@ I enjoy solving real problems through design, and continuously sharpening my cre
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
 </p>
 
+---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nolanhakim&show_icons=true&theme=tokyonight&hide=stars&count_private=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nolanhakim&layout=compact&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com/?user=nolanhakim&theme=tokyonight" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nolanhakim&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
 
-
-> *"Thank you for visiting my GitHub. Let’s create something great together!"*
+> *"Thank you for visiting my GitHub. Let's create something great together!"*
