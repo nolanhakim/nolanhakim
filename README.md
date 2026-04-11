@@ -58,9 +58,6 @@ I enjoy solving real problems through design, and continuously sharpening my cre
   <img src="https://streak-stats.demolab.com/?user=nolanhakim&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nolanhakim&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
 
 ---
 
