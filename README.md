@@ -66,19 +66,14 @@
 
 ### 📊 GitHub Activity
 
+### 📊 GitHub Activity
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nolanhakim&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=nolanhakim&theme=tokyonight&hide_border=true" height="150" alt="GitHub Streak" />
+  <img src="https://raw.githubusercontent.com/nolanhakim/nolanhakim/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nolanhakim&layout=compact&theme=tokyonight&hide_border=true" height="140" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nolanhakim&theme=tokyonight" width="90%" alt="Summary Cards" />
 </div>
-
----
-
-<p align="center">
-  <i>"Ready to troubleshoot, build, and design solutions that work seamlessly."</i>
-</p>
