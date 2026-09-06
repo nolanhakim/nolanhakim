@@ -1,7 +1,7 @@
 <div align="center">
 
   # Hi there, I'm Nolan Hakim 👋
-  ### IT Support • Web Developer • Graphic Designer
+  ### IT Support • Full Stack Dev
 
   <p align="center">
     Bridging technical infrastructure, modern web development, and creative visual design.
